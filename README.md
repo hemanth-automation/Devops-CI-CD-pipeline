@@ -147,3 +147,46 @@ GitHub: [hemanth-automation](https://github.com/hemanth-automation)
 ---
 
 ⭐ If you find this project useful, feel free to explore the repository!
+## 📸 Project Screenshots
+
+### 1. GitHub Repository
+
+![GitHub Profile](screenshots/01-GitHub/01-github-profile.png)
+
+![Repository Structure](screenshots/01-GitHub/02-repository-structure.png)
+
+![README Page](screenshots/01-GitHub/03-readme-page.png)
+
+![Commit History](screenshots/01-GitHub/04-commit-history.png)
+
+### 2. Maven Build
+
+![Maven Project Structure](screenshots/02-Maven/05-maven-project-structure.png)
+
+![POM XML](screenshots/02-Maven/06-pom-xml.png)
+
+![Maven Build Success](screenshots/02-Maven/07-maven-build-success.png)
+
+### 3. Docker Containerization
+
+![Dockerfile](screenshots/03-Docker/08-dockerfile.png)
+
+![Docker Image Build](screenshots/03-Docker/09-docker-image-build.png)
+
+![Running Container](screenshots/03-Docker/10-running-container.png)
+
+### 4. Jenkins CI/CD Pipeline
+
+![Jenkins Dashboard](screenshots/04-Jenkins/11-jenkins-dashboard.png)
+
+![Jenkins Configuration](screenshots/04-Jenkins/12-jenkins-configuration.png)
+
+![Pipeline Stage View](screenshots/04-Jenkins/13-pipeline-stage-view.png)
+
+![Console Output Success](screenshots/04-Jenkins/14-console-output-success.png)
+
+### 5. GitHub Webhook Integration with ngrok
+
+![ngrok Forwarding](screenshots/05-GitHub-Webhook-ngrok/15-ngrok-forwarding.png)
+
+![GitHub Webhook HTTP 200](screenshots/05-GitHub-Webhook-ngrok/16-github-webhook-http-200.png)
